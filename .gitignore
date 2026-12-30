@@ -1,0 +1,17 @@
+# Created by the build
+.gradle/
+.kotlin/
+build/
+
+# Settings of Android Studio and of this computer
+.idea/
+*.iml
+local.properties
+
+# Android Studio may create this file. It asks for one specific Java, which GitHub and other people
+# would have to download first. But Turnus can be built with every Java from version 17 on.
+gradle/gradle-daemon-jvm.properties
+
+# Never publish the key for signing releases
+*.jks
+*.keystore

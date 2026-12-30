@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    All texts of the app in English, the default language.
+
+    To add a language, copy this file to a new folder, for example values-fr for French, and
+    translate the texts. %s stands for a text and %d for a number. In "plurals", "one" is used for
+    the number 1 in English. Other languages have other rules, Android Studio helps with that.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name" translatable="false">Turnus</string>
+
+    <!-- General -->
+    <string name="tasks">Tasks</string>
+    <string name="statistics">Statistics</string>
+    <string name="log">Log</string>
+    <string name="settings">Settings</string>
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="save">Save</string>
+    <string name="undo">Undo</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="more">More options</string>
+
+    <!-- Intervals, for example "every 2 weeks" -->
+    <plurals name="every_days">
+        <item quantity="one">every day</item>
+        <item quantity="other">every %d days</item>
+    </plurals>
+    <plurals name="every_weeks">
+        <item quantity="one">every week</item>
+        <item quantity="other">every %d weeks</item>
+    </plurals>
+    <plurals name="every_months">
+        <item quantity="one">every month</item>
+        <item quantity="other">every %d months</item>
+    </plurals>
+    <plurals name="every_years">
+        <item quantity="one">every year</item>
+        <item quantity="other">every %d years</item>
+    </plurals>
+
+    <!-- Status of a task -->
+    <plurals name="due_in">
+        <item quantity="one">Due in %d day</item>
+        <item quantity="other">Due in %d days</item>
+    </plurals>
+    <string name="due_tomorrow">Due tomorrow</string>
+    <string name="due_today">Due today</string>
+    <plurals name="grace_left">
+        <item quantity="one">Grace period: %d day left</item>
+        <item quantity="other">Grace period: %d days left</item>
+    </plurals>
+    <string name="grace_last_day">Last day of the grace period</string>
+    <plurals name="overdue">
+        <item quantity="one">%d day overdue</item>
+        <item quantity="other">%d days overdue</item>
+    </plurals>
+    <string name="snoozed_until">Snoozed until %s</string>
+
+    <!-- List of tasks -->
+    <string name="add_task">Add a task</string>
+    <string name="no_tasks">No tasks yet</string>
+    <string name="no_tasks_hint">Tap + and add something you want to do regularly. For example: change the toothbrush, every 3 months.</string>
+    <string name="mark_as_done">Mark “%s” as done</string>
+    <string name="remind_later">Remind me later:</string>
+    <string name="snooze_3_days">+3 days</string>
+    <string name="snooze_1_week">+1 week</string>
+
+    <!-- One task -->
+    <string name="done">Done</string>
+    <string name="done_today">Done today</string>
+    <string name="done_on">Done on …</string>
+    <string name="grace_period">Grace period</string>
+    <string name="last_done">Last done</string>
+    <string name="due">Due</string>
+    <string name="grace_period_until">Grace period until</string>
+    <string name="planned">Planned</string>
+    <string name="on_average">On average</string>
+    <string name="reliability">Reliability</string>
+    <string name="deadlines_met">Deadlines met: %1$d of %2$d</string>
+    <string name="history">History</string>
+    <string name="starting_point">Starting point</string>
+    <string name="change_date">Change date</string>
+    <string name="remove_entry">Remove entry</string>
+    <plurals name="after_days">
+        <item quantity="one">after %d day</item>
+        <item quantity="other">after %d days</item>
+    </plurals>
+    <string name="on_time">on time</string>
+    <string name="in_grace">in the grace period</string>
+    <string name="late">too late</string>
+    <plurals name="days_late">
+        <item quantity="one">%d day too late</item>
+        <item quantity="other">%d days too late</item>
+    </plurals>
+
+    <!-- Form -->
+    <string name="new_task">New task</string>
+    <string name="edit_task">Edit task</string>
+    <string name="name">Name</string>
+    <string name="name_missing">Please enter a name.</string>
+    <string name="interval">Interval</string>
+    <string name="amount">Number</string>
+    <string name="amount_invalid">Please enter a number from 1 to 999.</string>
+    <string name="unit_days">Days</string>
+    <string name="unit_weeks">Weeks</string>
+    <string name="unit_months">Months</string>
+    <string name="unit_years">Years</string>
+    <string name="grace_period_hint">Extra time after the due date. Reminders start on its last day.</string>
+    <string name="last_done_on">Last done on</string>
+    <string name="form_preview">Due on %1$s, reminders from %2$s</string>
+
+    <!-- Statistics -->
+    <string name="no_statistics">Your statistics appear here with the first deadline you meet or miss.</string>
+    <string name="last_half_year">last 6 months</string>
+    <plurals name="trend_better">
+        <item quantity="one">More reliable than before: +%d percentage point</item>
+        <item quantity="other">More reliable than before: +%d percentage points</item>
+    </plurals>
+    <plurals name="trend_worse">
+        <item quantity="one">Less reliable than before: −%d percentage point</item>
+        <item quantity="other">Less reliable than before: −%d percentage points</item>
+    </plurals>
+    <string name="trend_same">About as reliable as before</string>
+    <string name="trend_unknown">The comparison with the past needs about 3 months of data.</string>
+    <string name="trend_explanation">Compares the last 6 months with everything before. Each task is only compared with itself.</string>
+    <string name="development">Development</string>
+    <string name="development_hint">Each point covers the 6 months before.</string>
+    <string name="overdue_per_day">Overdue tasks per day</string>
+    <string name="none">none</string>
+    <string name="two_or_more">2 or more</string>
+    <string name="streak">Streak</string>
+    <string name="streak_hint">deadlines met in a row, record: %d</string>
+    <string name="problem_child">Problem child</string>
+    <string name="no_problem_child">None</string>
+    <string name="no_problem_child_hint">Everything is going well.</string>
+    <string name="completions">Completions</string>
+    <string name="this_month">this month</string>
+    <string name="this_year">this year</string>
+    <string name="in_total">in total</string>
+    <string name="by_task">By task</string>
+    <string name="planned_and_average">Planned: %1$s. On average: %2$s.</string>
+
+    <!-- Badges. The titles are above a row of medals with numbers like 10, 25, 50 and 100. -->
+    <string name="badges">Badges: %1$d of %2$d</string>
+    <string name="progress">%1$d of %2$d</string>
+    <string name="bronze">Bronze</string>
+    <string name="silver">Silver</string>
+    <string name="gold">Gold</string>
+    <string name="diamond">Diamond</string>
+    <string name="badge_streak">Deadlines met in a row</string>
+    <string name="badge_total">Deadlines met in total</string>
+    <string name="badge_calm">Days without an overdue task</string>
+    <string name="badge_improvement">Percentage points more reliable than before</string>
+
+    <!-- The celebration of a new badge. The number is always 5 or more, so there is no singular. -->
+    <string name="praise_streak" tools:ignore="PluralsCandidate">%d deadlines in a row!</string>
+    <string name="praise_total" tools:ignore="PluralsCandidate">%d deadlines met!</string>
+    <string name="praise_calm" tools:ignore="PluralsCandidate">%d days without an overdue task!</string>
+    <string name="praise_improvement" tools:ignore="PluralsCandidate">%d percentage points more reliable!</string>
+    <string name="new_badge">New badge: %s</string>
+
+    <!-- Log. %1$s is the name of the task and %2$s a date. -->
+    <string name="empty_log">Everything you do in Turnus appears here.</string>
+    <string name="log_created">Created: %1$s</string>
+    <string name="log_edited">Edited: %1$s</string>
+    <string name="log_deleted">Deleted: %1$s</string>
+    <string name="log_done">Done: %1$s</string>
+    <string name="log_done_on">Done on %2$s: %1$s</string>
+    <string name="log_history_changed">Date changed to %2$s: %1$s</string>
+    <string name="log_history_removed">Entry of %2$s removed: %1$s</string>
+    <string name="log_snoozed">Snoozed until %2$s: %1$s</string>
+    <string name="log_undone">Undone: %1$s</string>
+    <string name="log_import_undone">Import undone</string>
+    <string name="log_imported">Data imported</string>
+    <string name="log_exported">Data exported</string>
+    <string name="log_reminder_time">Reminder time changed</string>
+
+    <!-- Settings -->
+    <string name="reminders">Reminders</string>
+    <string name="reminder_time">Time</string>
+    <string name="reminder_time_hint">Around %s, every day until the task is done</string>
+    <string name="data">Data</string>
+    <string name="export_data">Export</string>
+    <string name="export_hint">Save tasks, history and log as a file</string>
+    <string name="export_failed">The file could not be saved.</string>
+    <string name="import_data">Import</string>
+    <string name="import_hint">Replace everything with the content of a file</string>
+    <string name="import_failed">This is not a valid Turnus file. Your data has not been changed.</string>
+    <string name="no_file_app">This phone has no app for choosing files.</string>
+    <string name="import_question">Replace all data?</string>
+    <plurals name="import_content">
+        <item quantity="one">The file contains %d task. It replaces all tasks, the history and the log on this phone.</item>
+        <item quantity="other">The file contains %d tasks. They replace all tasks, the history and the log on this phone.</item>
+    </plurals>
+    <string name="replace">Replace</string>
+    <string name="language">Language</string>
+    <string name="general">General</string>
+
+    <!-- About -->
+    <string name="about">About Turnus</string>
+    <string name="version">Version %s</string>
+    <string name="made_by">By Andreas Giemza</string>
+    <string name="made_with_ai">Made with AI</string>
+    <string name="license">Free software under the GPL 3.0</string>
+
+    <!-- Problems -->
+    <string name="notifications_off">Notifications are turned off, so Turnus cannot remind you.</string>
+    <string name="turn_on">Turn on</string>
+    <string name="may_be_paused">Android may pause Turnus if you do not open it for a while. Then there would be no more reminders. You can turn this off in the settings of the app.</string>
+    <string name="background_restricted">The battery settings do not allow Turnus to work in the background. Reminders may not arrive.</string>
+    <string name="hide">Hide</string>
+    <string name="open_settings">Open settings</string>
+    <string name="saving_failed">Could not be saved. Is there enough free space on the phone?</string>
+    <string name="file_was_damaged">The saved data was damaged and could not be loaded. If you have an export, you can import it in the settings.</string>
+
+    <!-- Widget -->
+    <string name="widget_description">All tasks with their status</string>
+</resources>

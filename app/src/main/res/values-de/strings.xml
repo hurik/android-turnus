@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- General -->
+    <string name="tasks">Aufgaben</string>
+    <string name="statistics">Statistik</string>
+    <string name="log">Log</string>
+    <string name="settings">Einstellungen</string>
+    <string name="back">Zurück</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="ok">OK</string>
+    <string name="save">Speichern</string>
+    <string name="undo">Rückgängig</string>
+    <string name="edit">Bearbeiten</string>
+    <string name="delete">Löschen</string>
+    <string name="more">Weitere Optionen</string>
+
+    <!-- Intervals, for example "every 2 weeks" -->
+    <plurals name="every_days">
+        <item quantity="one">jeden Tag</item>
+        <item quantity="other">alle %d Tage</item>
+    </plurals>
+    <plurals name="every_weeks">
+        <item quantity="one">jede Woche</item>
+        <item quantity="other">alle %d Wochen</item>
+    </plurals>
+    <plurals name="every_months">
+        <item quantity="one">jeden Monat</item>
+        <item quantity="other">alle %d Monate</item>
+    </plurals>
+    <plurals name="every_years">
+        <item quantity="one">jedes Jahr</item>
+        <item quantity="other">alle %d Jahre</item>
+    </plurals>
+
+    <!-- Status of a task -->
+    <plurals name="due_in">
+        <item quantity="one">In %d Tag fällig</item>
+        <item quantity="other">In %d Tagen fällig</item>
+    </plurals>
+    <string name="due_tomorrow">Morgen fällig</string>
+    <string name="due_today">Heute fällig</string>
+    <plurals name="grace_left">
+        <item quantity="one">Karenzzeit: noch %d Tag</item>
+        <item quantity="other">Karenzzeit: noch %d Tage</item>
+    </plurals>
+    <string name="grace_last_day">Letzter Tag der Karenzzeit</string>
+    <plurals name="overdue">
+        <item quantity="one">%d Tag überfällig</item>
+        <item quantity="other">%d Tage überfällig</item>
+    </plurals>
+    <string name="snoozed_until">Aufgeschoben bis %s</string>
+
+    <!-- List of tasks -->
+    <string name="add_task">Aufgabe hinzufügen</string>
+    <string name="no_tasks">Noch keine Aufgaben</string>
+    <string name="no_tasks_hint">Tippe auf + und lege etwas an, das du regelmäßig erledigen willst. Zum Beispiel: Zahnbürste wechseln, alle 3 Monate.</string>
+    <string name="mark_as_done">„%s“ abhaken</string>
+    <string name="remind_later">Später erinnern:</string>
+    <string name="snooze_3_days">+3 Tage</string>
+    <string name="snooze_1_week">+1 Woche</string>
+
+    <!-- One task -->
+    <string name="done">Erledigt</string>
+    <string name="done_today">Heute erledigt</string>
+    <string name="done_on">Erledigt am …</string>
+    <string name="grace_period">Karenzzeit</string>
+    <string name="last_done">Zuletzt erledigt</string>
+    <string name="due">Fällig</string>
+    <string name="grace_period_until">Karenzzeit bis</string>
+    <string name="planned">Geplant</string>
+    <string name="on_average">Im Durchschnitt</string>
+    <string name="reliability">Zuverlässigkeit</string>
+    <string name="deadlines_met">%1$d von %2$d Fristen eingehalten</string>
+    <string name="history">Verlauf</string>
+    <string name="starting_point">Startpunkt</string>
+    <string name="change_date">Datum ändern</string>
+    <string name="remove_entry">Eintrag löschen</string>
+    <plurals name="after_days">
+        <item quantity="one">nach %d Tag</item>
+        <item quantity="other">nach %d Tagen</item>
+    </plurals>
+    <string name="on_time">pünktlich</string>
+    <string name="in_grace">in der Karenzzeit</string>
+    <string name="late">zu spät</string>
+    <plurals name="days_late">
+        <item quantity="one">%d Tag zu spät</item>
+        <item quantity="other">%d Tage zu spät</item>
+    </plurals>
+
+    <!-- Form -->
+    <string name="new_task">Neue Aufgabe</string>
+    <string name="edit_task">Aufgabe bearbeiten</string>
+    <string name="name">Name</string>
+    <string name="name_missing">Bitte gib einen Namen ein.</string>
+    <string name="interval">Intervall</string>
+    <string name="amount">Anzahl</string>
+    <string name="amount_invalid">Bitte gib eine Zahl von 1 bis 999 ein.</string>
+    <string name="unit_days">Tage</string>
+    <string name="unit_weeks">Wochen</string>
+    <string name="unit_months">Monate</string>
+    <string name="unit_years">Jahre</string>
+    <string name="grace_period_hint">Zusätzliche Zeit nach der Fälligkeit. Erinnert wirst du ab dem letzten Tag.</string>
+    <string name="last_done_on">Zuletzt erledigt am</string>
+    <string name="form_preview">Fällig am %1$s, Erinnerung ab %2$s</string>
+
+    <!-- Statistics -->
+    <string name="no_statistics">Die Statistik erscheint mit deiner ersten eingehaltenen oder verpassten Frist.</string>
+    <string name="last_half_year">letzte 6 Monate</string>
+    <plurals name="trend_better">
+        <item quantity="one">Zuverlässiger als früher: +%d Prozentpunkt</item>
+        <item quantity="other">Zuverlässiger als früher: +%d Prozentpunkte</item>
+    </plurals>
+    <plurals name="trend_worse">
+        <item quantity="one">Weniger zuverlässig als früher: −%d Prozentpunkt</item>
+        <item quantity="other">Weniger zuverlässig als früher: −%d Prozentpunkte</item>
+    </plurals>
+    <string name="trend_same">Etwa so zuverlässig wie früher</string>
+    <string name="trend_unknown">Der Vergleich mit früher braucht Daten aus etwa 3 Monaten.</string>
+    <string name="trend_explanation">Vergleicht die letzten 6 Monate mit allem davor. Jede Aufgabe wird nur mit sich selbst verglichen.</string>
+    <string name="development">Entwicklung</string>
+    <string name="development_hint">Jeder Punkt fasst die 6 Monate davor zusammen.</string>
+    <string name="overdue_per_day">Überfällige Aufgaben pro Tag</string>
+    <string name="none">keine</string>
+    <string name="two_or_more">2 oder mehr</string>
+    <string name="streak">Serie</string>
+    <string name="streak_hint">Fristen in Folge eingehalten, Rekord: %d</string>
+    <string name="problem_child">Sorgenkind</string>
+    <string name="no_problem_child">Keins</string>
+    <string name="no_problem_child_hint">Alles läuft rund.</string>
+    <string name="completions">Erledigungen</string>
+    <string name="this_month">diesen Monat</string>
+    <string name="this_year">dieses Jahr</string>
+    <string name="in_total">insgesamt</string>
+    <string name="by_task">Pro Aufgabe</string>
+    <string name="planned_and_average">Geplant: %1$s. Im Durchschnitt: %2$s.</string>
+
+    <!-- Badges -->
+    <string name="badges">Abzeichen: %1$d von %2$d</string>
+    <string name="progress">%1$d von %2$d</string>
+    <string name="bronze">Bronze</string>
+    <string name="silver">Silber</string>
+    <string name="gold">Gold</string>
+    <string name="diamond">Diamant</string>
+    <string name="badge_streak">Fristen in Folge eingehalten</string>
+    <string name="badge_total">Fristen insgesamt eingehalten</string>
+    <string name="badge_calm">Tage ohne überfällige Aufgabe</string>
+    <string name="badge_improvement">Prozentpunkte zuverlässiger als früher</string>
+    <string name="praise_streak" tools:ignore="Typos">%d Fristen in Folge!</string>
+    <string name="praise_total">%d Fristen eingehalten!</string>
+    <string name="praise_calm">%d Tage ohne überfällige Aufgabe!</string>
+    <string name="praise_improvement">%d Prozentpunkte zuverlässiger!</string>
+    <string name="new_badge">Neues Abzeichen in %s</string>
+
+    <!-- Log. %1$s is the name of the task and %2$s a date. -->
+    <string name="empty_log">Hier erscheint alles, was du in Turnus machst.</string>
+    <string name="log_created">Angelegt: %1$s</string>
+    <string name="log_edited">Bearbeitet: %1$s</string>
+    <string name="log_deleted">Gelöscht: %1$s</string>
+    <string name="log_done">Erledigt: %1$s</string>
+    <string name="log_done_on">Erledigt am %2$s: %1$s</string>
+    <string name="log_history_changed">Datum geändert auf %2$s: %1$s</string>
+    <string name="log_history_removed">Eintrag vom %2$s gelöscht: %1$s</string>
+    <string name="log_snoozed">Aufgeschoben bis %2$s: %1$s</string>
+    <string name="log_undone">Rückgängig gemacht: %1$s</string>
+    <string name="log_import_undone">Import rückgängig gemacht</string>
+    <string name="log_imported">Daten importiert</string>
+    <string name="log_exported">Daten exportiert</string>
+    <string name="log_reminder_time">Uhrzeit der Erinnerung geändert</string>
+
+    <!-- Settings -->
+    <string name="reminders">Erinnerungen</string>
+    <string name="reminder_time">Uhrzeit</string>
+    <string name="reminder_time_hint">Etwa um %s, jeden Tag bis zum Abhaken</string>
+    <string name="data">Daten</string>
+    <string name="export_data">Exportieren</string>
+    <string name="export_hint">Aufgaben, Verlauf und Log als Datei sichern</string>
+    <string name="export_failed">Die Datei konnte nicht gespeichert werden.</string>
+    <string name="import_data">Importieren</string>
+    <string name="import_hint">Alles durch den Inhalt einer Datei ersetzen</string>
+    <string name="import_failed">Das ist keine gültige Turnus-Datei. Deine Daten wurden nicht verändert.</string>
+    <string name="no_file_app">Auf diesem Handy gibt es keine App, um Dateien auszuwählen.</string>
+    <string name="import_question">Alle Daten ersetzen?</string>
+    <plurals name="import_content">
+        <item quantity="one">Die Datei enthält %d Aufgabe. Sie ersetzt alle Aufgaben, den Verlauf und das Log auf diesem Handy.</item>
+        <item quantity="other">Die Datei enthält %d Aufgaben. Sie ersetzen alle Aufgaben, den Verlauf und das Log auf diesem Handy.</item>
+    </plurals>
+    <string name="replace">Ersetzen</string>
+    <string name="language">Sprache</string>
+    <string name="general">Allgemein</string>
+
+    <!-- About -->
+    <string name="about">Über Turnus</string>
+    <string name="version">Version %s</string>
+    <string name="made_by">Von Andreas Giemza</string>
+    <string name="made_with_ai">Mit KI gemacht</string>
+    <string name="license">Freie Software unter der GPL 3.0</string>
+
+    <!-- Problems -->
+    <string name="notifications_off">Benachrichtigungen sind aus. Turnus kann dich nicht erinnern.</string>
+    <string name="turn_on">Einschalten</string>
+    <string name="may_be_paused">Android kann Turnus pausieren, wenn du die App länger nicht öffnest. Dann kommen keine Erinnerungen mehr. In den Einstellungen der App kannst du das abschalten.</string>
+    <string name="background_restricted">Die Akku-Einstellungen erlauben Turnus nicht, im Hintergrund zu arbeiten. Erinnerungen kommen vielleicht nicht an.</string>
+    <string name="hide">Ausblenden</string>
+    <string name="open_settings">Einstellungen öffnen</string>
+    <string name="saving_failed">Konnte nicht gespeichert werden. Ist auf dem Handy noch genug Platz?</string>
+    <string name="file_was_damaged">Die gespeicherten Daten waren beschädigt und ließen sich nicht laden. Wenn du einen Export hast, kannst du ihn in den Einstellungen importieren.</string>
+
+    <!-- Widget -->
+    <string name="widget_description">Alle Aufgaben mit ihrem Status</string>
+</resources>

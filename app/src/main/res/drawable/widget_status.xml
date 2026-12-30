@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The colored bar in front of a task. The level is the position in the enum Status. -->
+<level-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:maxLevel="0">
+        <shape>
+            <solid android:color="@color/green" />
+            <corners android:radius="2dp" />
+        </shape>
+    </item>
+    <item android:maxLevel="1">
+        <shape>
+            <solid android:color="@color/orange" />
+            <corners android:radius="2dp" />
+        </shape>
+    </item>
+    <item android:maxLevel="2">
+        <shape>
+            <solid android:color="@color/red" />
+            <corners android:radius="2dp" />
+        </shape>
+    </item>
+</level-list>

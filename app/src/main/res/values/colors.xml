@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Colors that the app and the widget share. The dark variants are in values-night/colors.xml. -->
+<resources>
+    <!-- The traffic light: areas -->
+    <color name="green">#43A563</color>
+    <color name="orange">#F0A030</color>
+    <color name="red">#E0524A</color>
+
+    <!-- The traffic light: text, with more contrast -->
+    <color name="green_text">#1F7A3D</color>
+    <color name="orange_text">#9A5300</color>
+    <color name="red_text">#BC2F28</color>
+
+    <color name="widget_background">#F8F9FF</color>
+    <color name="widget_text">#191C20</color>
+    <color name="widget_icon">#73777F</color>
+
+    <color name="window_background">#F8F9FF</color>
+</resources>

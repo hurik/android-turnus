@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only used for the moment before the app has drawn its first screen. For the rest see ui/Theme.kt. -->
+<resources>
+    <style name="Theme.Turnus" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+    </style>
+</resources>
